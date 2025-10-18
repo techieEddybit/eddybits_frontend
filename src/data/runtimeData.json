@@ -1,0 +1,362 @@
+[
+    {
+        "S.no": 1,
+        "Date": "12/11/2024",
+        "Start Time": "11:25PM",
+        "Stop Time": "11:59PM",
+        "Running Duration": "34 Minutes",
+        "Units (KVAh)": 38,
+        "Fuel Consumed (L)": 49
+    },
+    {
+        "S.no": 2,
+        "Date": "12/28/2024",
+        "Start Time": "06:29PM",
+        "Stop Time": "06:45PM",
+        "Running Duration": "16 Minutes",
+        "Units (KVAh)": 31,
+        "Fuel Consumed (L)": 38
+    },
+    {
+        "S.no": 3,
+        "Date": "12/22/2024",
+        "Start Time": "12:49AM",
+        "Stop Time": "01:21AM",
+        "Running Duration": "32 Minutes",
+        "Units (KVAh)": 15,
+        "Fuel Consumed (L)": 43
+    },
+    {
+        "S.no": 4,
+        "Date": "12/03/2024",
+        "Start Time": "06:34AM",
+        "Stop Time": "07:16AM",
+        "Running Duration": "42 Minutes",
+        "Units (KVAh)": 17,
+        "Fuel Consumed (L)": 16
+    },
+    {
+        "S.no": 5,
+        "Date": "12/25/2024",
+        "Start Time": "12:06PM",
+        "Stop Time": "12:56PM",
+        "Running Duration": "50 Minutes",
+        "Units (KVAh)": 37,
+        "Fuel Consumed (L)": 20
+    },
+    {
+        "S.no": 6,
+        "Date": "12/24/2024",
+        "Start Time": "07:27PM",
+        "Stop Time": "07:45PM",
+        "Running Duration": "18 Minutes",
+        "Units (KVAh)": 39,
+        "Fuel Consumed (L)": 28
+    },
+    {
+        "S.no": 7,
+        "Date": "11/30/2024",
+        "Start Time": "01:30PM",
+        "Stop Time": "02:17PM",
+        "Running Duration": "47 Minutes",
+        "Units (KVAh)": 28,
+        "Fuel Consumed (L)": 10
+    },
+    {
+        "S.no": 8,
+        "Date": "12/10/2024",
+        "Start Time": "12:54AM",
+        "Stop Time": "01:44AM",
+        "Running Duration": "50 Minutes",
+        "Units (KVAh)": 29,
+        "Fuel Consumed (L)": 45
+    },
+    {
+        "S.no": 9,
+        "Date": "12/15/2024",
+        "Start Time": "06:07AM",
+        "Stop Time": "07:03AM",
+        "Running Duration": "56 Minutes",
+        "Units (KVAh)": 38,
+        "Fuel Consumed (L)": 34
+    },
+    {
+        "S.no": 10,
+        "Date": "12/26/2024",
+        "Start Time": "12:10PM",
+        "Stop Time": "12:57PM",
+        "Running Duration": "47 Minutes",
+        "Units (KVAh)": 26,
+        "Fuel Consumed (L)": 17
+    },
+    {
+        "S.no": 11,
+        "Date": "12/03/2024",
+        "Start Time": "09:03PM",
+        "Stop Time": "09:56PM",
+        "Running Duration": "53 Minutes",
+        "Units (KVAh)": 38,
+        "Fuel Consumed (L)": 16
+    },
+    {
+        "S.no": 12,
+        "Date": "12/25/2024",
+        "Start Time": "10:54PM",
+        "Stop Time": "11:17PM",
+        "Running Duration": "23 Minutes",
+        "Units (KVAh)": 14,
+        "Fuel Consumed (L)": 45
+    },
+    {
+        "S.no": 13,
+        "Date": "12/23/2024",
+        "Start Time": "08:28AM",
+        "Stop Time": "09:10AM",
+        "Running Duration": "42 Minutes",
+        "Units (KVAh)": 18,
+        "Fuel Consumed (L)": 46
+    },
+    {
+        "S.no": 14,
+        "Date": "12/15/2024",
+        "Start Time": "08:20AM",
+        "Stop Time": "09:20AM",
+        "Running Duration": "60 Minutes",
+        "Units (KVAh)": 48,
+        "Fuel Consumed (L)": 31
+    },
+    {
+        "S.no": 15,
+        "Date": "12/15/2024",
+        "Start Time": "05:29AM",
+        "Stop Time": "06:00AM",
+        "Running Duration": "31 Minutes",
+        "Units (KVAh)": 13,
+        "Fuel Consumed (L)": 49
+    },
+    {
+        "S.no": 16,
+        "Date": "12/19/2024",
+        "Start Time": "09:51PM",
+        "Stop Time": "10:22PM",
+        "Running Duration": "31 Minutes",
+        "Units (KVAh)": 40,
+        "Fuel Consumed (L)": 22
+    },
+    {
+        "S.no": 17,
+        "Date": "12/16/2024",
+        "Start Time": "05:03AM",
+        "Stop Time": "05:54AM",
+        "Running Duration": "51 Minutes",
+        "Units (KVAh)": 40,
+        "Fuel Consumed (L)": 11
+    },
+    {
+        "S.no": 18,
+        "Date": "12/29/2024",
+        "Start Time": "04:50PM",
+        "Stop Time": "05:38PM",
+        "Running Duration": "48 Minutes",
+        "Units (KVAh)": 24,
+        "Fuel Consumed (L)": 40
+    },
+    {
+        "S.no": 19,
+        "Date": "12/26/2024",
+        "Start Time": "07:27PM",
+        "Stop Time": "08:18PM",
+        "Running Duration": "51 Minutes",
+        "Units (KVAh)": 25,
+        "Fuel Consumed (L)": 35
+    },
+    {
+        "S.no": 20,
+        "Date": "12/27/2024",
+        "Start Time": "06:56PM",
+        "Stop Time": "07:18PM",
+        "Running Duration": "22 Minutes",
+        "Units (KVAh)": 33,
+        "Fuel Consumed (L)": 32
+    },
+    {
+        "S.no": 21,
+        "Date": "11/30/2024",
+        "Start Time": "08:25PM",
+        "Stop Time": "08:45PM",
+        "Running Duration": "20 Minutes",
+        "Units (KVAh)": 37,
+        "Fuel Consumed (L)": 28
+    },
+    {
+        "S.no": 22,
+        "Date": "12/04/2024",
+        "Start Time": "09:01AM",
+        "Stop Time": "09:53AM",
+        "Running Duration": "52 Minutes",
+        "Units (KVAh)": 23,
+        "Fuel Consumed (L)": 34
+    },
+    {
+        "S.no": 23,
+        "Date": "12/23/2024",
+        "Start Time": "08:45AM",
+        "Stop Time": "09:20AM",
+        "Running Duration": "35 Minutes",
+        "Units (KVAh)": 32,
+        "Fuel Consumed (L)": 47
+    },
+    {
+        "S.no": 24,
+        "Date": "12/14/2024",
+        "Start Time": "10:44AM",
+        "Stop Time": "11:27AM",
+        "Running Duration": "43 Minutes",
+        "Units (KVAh)": 25,
+        "Fuel Consumed (L)": 27
+    },
+    {
+        "S.no": 25,
+        "Date": "12/28/2024",
+        "Start Time": "02:30PM",
+        "Stop Time": "03:06PM",
+        "Running Duration": "36 Minutes",
+        "Units (KVAh)": 24,
+        "Fuel Consumed (L)": 44
+    },
+    {
+        "S.no": 26,
+        "Date": "12/05/2024",
+        "Start Time": "12:08PM",
+        "Stop Time": "12:39PM",
+        "Running Duration": "31 Minutes",
+        "Units (KVAh)": 28,
+        "Fuel Consumed (L)": 43
+    },
+    {
+        "S.no": 27,
+        "Date": "12/29/2024",
+        "Start Time": "05:55PM",
+        "Stop Time": "06:41PM",
+        "Running Duration": "46 Minutes",
+        "Units (KVAh)": 37,
+        "Fuel Consumed (L)": 29
+    },
+    {
+        "S.no": 28,
+        "Date": "12/24/2024",
+        "Start Time": "05:15PM",
+        "Stop Time": "05:58PM",
+        "Running Duration": "43 Minutes",
+        "Units (KVAh)": 29,
+        "Fuel Consumed (L)": 26
+    },
+    {
+        "S.no": 29,
+        "Date": "12/21/2024",
+        "Start Time": "12:25AM",
+        "Stop Time": "01:02AM",
+        "Running Duration": "37 Minutes",
+        "Units (KVAh)": 48,
+        "Fuel Consumed (L)": 32
+    },
+    {
+        "S.no": 30,
+        "Date": "12/27/2024",
+        "Start Time": "11:14AM",
+        "Stop Time": "11:49AM",
+        "Running Duration": "35 Minutes",
+        "Units (KVAh)": 23,
+        "Fuel Consumed (L)": 10
+    },
+    {
+        "S.no": 31,
+        "Date": "12/06/2024",
+        "Start Time": "05:00PM",
+        "Stop Time": "05:38PM",
+        "Running Duration": "38 Minutes",
+        "Units (KVAh)": 35,
+        "Fuel Consumed (L)": 19
+    },
+    {
+        "S.no": 32,
+        "Date": "12/08/2024",
+        "Start Time": "10:12AM",
+        "Stop Time": "10:42AM",
+        "Running Duration": "30 Minutes",
+        "Units (KVAh)": 33,
+        "Fuel Consumed (L)": 50
+    },
+    {
+        "S.no": 33,
+        "Date": "12/08/2024",
+        "Start Time": "05:33AM",
+        "Stop Time": "06:12AM",
+        "Running Duration": "39 Minutes",
+        "Units (KVAh)": 32,
+        "Fuel Consumed (L)": 12
+    },
+    {
+        "S.no": 34,
+        "Date": "12/15/2024",
+        "Start Time": "11:06PM",
+        "Stop Time": "12:02AM",
+        "Running Duration": "56 Minutes",
+        "Units (KVAh)": 19,
+        "Fuel Consumed (L)": 47
+    },
+    {
+        "S.no": 35,
+        "Date": "12/04/2024",
+        "Start Time": "05:55AM",
+        "Stop Time": "06:49AM",
+        "Running Duration": "54 Minutes",
+        "Units (KVAh)": 34,
+        "Fuel Consumed (L)": 18
+    },
+    {
+        "S.no": 36,
+        "Date": "12/15/2024",
+        "Start Time": "12:59AM",
+        "Stop Time": "01:26AM",
+        "Running Duration": "27 Minutes",
+        "Units (KVAh)": 16,
+        "Fuel Consumed (L)": 16
+    },
+    {
+        "S.no": 37,
+        "Date": "12/06/2024",
+        "Start Time": "08:28AM",
+        "Stop Time": "08:49AM",
+        "Running Duration": "21 Minutes",
+        "Units (KVAh)": 37,
+        "Fuel Consumed (L)": 23
+    },
+    {
+        "S.no": 38,
+        "Date": "12/28/2024",
+        "Start Time": "08:15AM",
+        "Stop Time": "08:58AM",
+        "Running Duration": "43 Minutes",
+        "Units (KVAh)": 40,
+        "Fuel Consumed (L)": 23
+    },
+    {
+        "S.no": 39,
+        "Date": "12/07/2024",
+        "Start Time": "09:30PM",
+        "Stop Time": "10:05PM",
+        "Running Duration": "35 Minutes",
+        "Units (KVAh)": 18,
+        "Fuel Consumed (L)": 23
+    },
+    {
+        "S.no": 40,
+        "Date": "12/27/2024",
+        "Start Time": "09:46AM",
+        "Stop Time": "10:05AM",
+        "Running Duration": "19 Minutes",
+        "Units (KVAh)": 32,
+        "Fuel Consumed (L)": 35
+    }
+]
